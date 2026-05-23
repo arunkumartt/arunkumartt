@@ -127,21 +127,6 @@ Reusable authentication system with login, signup, and session management built 
 `Python` `Django` `HTML` `CSS`
 
 ---
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arunkumartt&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" alt="GitHub Stats"/>
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumartt&layout=compact&theme=default&hide_border=true" height="150" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=arunkumartt&theme=default&hide_border=true" height="150" alt="GitHub Streak"/>
-</p>
-
----
-
 ## 💼 Experience Timeline
 
 ```
